@@ -732,6 +732,15 @@ footer{background:#1d2b3a;padding:60px 5% 32px;color:rgba(255,255,255,.7);}
       <h2 class="serif">料金プラン</h2>
       <p class="badge-row"><span class="info-badge">会員制 / 入会金無料</span></p>
     </div>
+
+    <div class="features-toggle-wrap fade">
+      <button class="features-toggle" id="priceToggle" type="button">
+        <span>詳しく見る</span><span class="toggle"></span>
+      </button>
+    </div>
+
+    <div class="features-body" id="priceBody">
+      <div class="features-body-inner">
     <p class="price-note" style="margin-top:0;">※ 表示はすべて税込価格です。姿勢改善プログラム・ダイエットプログラムはOPEN記念価格(先着5名様限定)です。各メニューをタップして詳細をご確認ください。</p>
 
     <div class="price-acc fade">
@@ -1027,6 +1036,8 @@ footer{background:#1d2b3a;padding:60px 5% 32px;color:rgba(255,255,255,.7);}
         </div></div>
       </div>
     </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1294,6 +1305,7 @@ function initToggleSection(toggleId, bodyId) {
 initToggleSection('featuresToggle', 'featuresBody');
 initToggleSection('recommendToggle', 'recommendBody');
 initToggleSection('flowToggle', 'flowBody');
+initToggleSection('priceToggle', 'priceBody');
 
 // FAQ accordion
 document.querySelectorAll('.faq-item').forEach(item => {
