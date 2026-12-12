@@ -595,24 +595,35 @@ footer{background:#1d2b3a;padding:60px 5% 32px;color:rgba(255,255,255,.7);}
       <span class="en">FOR YOU</span>
       <h2 class="serif">こんな方におすすめ</h2>
     </div>
-    <ul class="recommend-list fade">
-      <li>
-        <h3>① 姿勢を整えたい</h3>
-        <p>猫背・巻き肩・反り腰など、姿勢が気になる方</p>
-      </li>
-      <li>
-        <h3>② 肩こり・腰まわりの不調が気になる</h3>
-        <p>その場しのぎではなく、身体の使い方から見直したい方</p>
-      </li>
-      <li>
-        <h3>③ 運動が苦手・ジムが続かなかった</h3>
-        <p>自分に合った方法で、無理なく身体を動かしたい方</p>
-      </li>
-      <li>
-        <h3>④ 健康的に身体を変えたい</h3>
-        <p>ダイエット・ボディメイク・体力づくりを始めたい方</p>
-      </li>
-    </ul>
+
+    <div class="features-toggle-wrap fade">
+      <button class="features-toggle" id="recommendToggle" type="button">
+        <span>詳しく見る</span><span class="toggle"></span>
+      </button>
+    </div>
+
+    <div class="features-body" id="recommendBody">
+      <div class="features-body-inner">
+        <ul class="recommend-list fade">
+          <li>
+            <h3>① 姿勢を整えたい</h3>
+            <p>猫背・巻き肩・反り腰など、姿勢が気になる方</p>
+          </li>
+          <li>
+            <h3>② 肩こり・腰まわりの不調が気になる</h3>
+            <p>その場しのぎではなく、身体の使い方から見直したい方</p>
+          </li>
+          <li>
+            <h3>③ 運動が苦手・ジムが続かなかった</h3>
+            <p>自分に合った方法で、無理なく身体を動かしたい方</p>
+          </li>
+          <li>
+            <h3>④ 健康的に身体を変えたい</h3>
+            <p>ダイエット・ボディメイク・体力づくりを始めたい方</p>
+          </li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -1258,17 +1269,21 @@ const observer = new IntersectionObserver(entries => {
 }, { threshold: 0.12 });
 document.querySelectorAll('.fade').forEach(el => observer.observe(el));
 
-// Features accordion
-const featuresToggle = document.getElementById('featuresToggle');
-const featuresBody = document.getElementById('featuresBody');
-featuresToggle.addEventListener('click', () => {
-  const isOpen = featuresToggle.classList.toggle('open');
-  if (isOpen) {
-    featuresBody.querySelectorAll('.fade').forEach(el => el.classList.add('visible'));
-  }
-  featuresBody.style.maxHeight = isOpen ? featuresBody.scrollHeight + 'px' : 0;
-  featuresToggle.querySelector('span:first-child').textContent = isOpen ? '閉じる' : '詳しく見る';
-});
+// Simple toggle sections (features / recommend)
+function initToggleSection(toggleId, bodyId) {
+  const toggle = document.getElementById(toggleId);
+  const body = document.getElementById(bodyId);
+  toggle.addEventListener('click', () => {
+    const isOpen = toggle.classList.toggle('open');
+    if (isOpen) {
+      body.querySelectorAll('.fade').forEach(el => el.classList.add('visible'));
+    }
+    body.style.maxHeight = isOpen ? body.scrollHeight + 'px' : 0;
+    toggle.querySelector('span:first-child').textContent = isOpen ? '閉じる' : '詳しく見る';
+  });
+}
+initToggleSection('featuresToggle', 'featuresBody');
+initToggleSection('recommendToggle', 'recommendBody');
 
 // FAQ accordion
 document.querySelectorAll('.faq-item').forEach(item => {
