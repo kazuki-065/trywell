@@ -212,6 +212,10 @@ section{padding:110px 5%;}
 .features-toggle .toggle::before{width:11px;height:1.5px;transform:translate(-50%,-50%);}
 .features-toggle .toggle::after{width:1.5px;height:11px;transform:translate(-50%,-50%);}
 .features-toggle.open .toggle::after{transform:translate(-50%,-50%) rotate(90deg);opacity:0;}
+.features-toggle.light{border-color:var(--gold-light);color:#fff;}
+.features-toggle.light:hover{background:rgba(255,255,255,.08);}
+.features-toggle.light .toggle{border-color:var(--gold-light);}
+.features-toggle.light .toggle::before,.features-toggle.light .toggle::after{background:var(--gold-light);}
 .features-body{max-height:0;overflow:hidden;transition:max-height .5s ease;}
 .features-body-inner{padding-top:64px;}
 .feature-visual{
@@ -690,26 +694,37 @@ footer{background:#1d2b3a;padding:60px 5% 32px;color:rgba(255,255,255,.7);}
       <span class="en">FLOW</span>
       <h2 class="serif">ご利用の流れ</h2>
     </div>
-    <div class="flow-steps">
-      <div class="flow-step fade">
-        <span class="step-num en">STEP 01</span>
-        <h3>カウンセリング</h3>
-        <p>お悩みやご希望を丁寧にヒアリング。姿勢写真の撮影と簡易分析で、現在の姿勢タイプをその場でご説明します。</p>
-      </div>
-      <div class="flow-step fade">
-        <span class="step-num en">STEP 02</span>
-        <h3>体験セッション</h3>
-        <p>カウンセリングと合わせて75分、分析結果をもとに実際のトレーニングを体験。身体の変化をその日のうちに実感していただけます。</p>
-      </div>
-      <div class="flow-step fade">
-        <span class="step-num en">STEP 03</span>
-        <h3>プログラム設計</h3>
-        <p>目標と生活スタイルに合わせて、通う頻度・期間・内容を完全オーダーメイドでご提案します。</p>
-      </div>
-      <div class="flow-step fade">
-        <span class="step-num en">STEP 04</span>
-        <h3>セッション開始</h3>
-        <p>マンツーマンセッションと生活習慣サポートで、理想の姿勢へ。定期的に姿勢を再分析し、変化を見える化します。</p>
+
+    <div class="features-toggle-wrap fade">
+      <button class="features-toggle light" id="flowToggle" type="button">
+        <span>詳しく見る</span><span class="toggle"></span>
+      </button>
+    </div>
+
+    <div class="features-body" id="flowBody">
+      <div class="features-body-inner">
+        <div class="flow-steps">
+          <div class="flow-step fade">
+            <span class="step-num en">STEP 01</span>
+            <h3>カウンセリング</h3>
+            <p>お悩みやご希望を丁寧にヒアリング。姿勢写真の撮影と簡易分析で、現在の姿勢タイプをその場でご説明します。</p>
+          </div>
+          <div class="flow-step fade">
+            <span class="step-num en">STEP 02</span>
+            <h3>体験セッション</h3>
+            <p>カウンセリングと合わせて75分、分析結果をもとに実際のトレーニングを体験。身体の変化をその日のうちに実感していただけます。</p>
+          </div>
+          <div class="flow-step fade">
+            <span class="step-num en">STEP 03</span>
+            <h3>プログラム設計</h3>
+            <p>目標と生活スタイルに合わせて、通う頻度・期間・内容を完全オーダーメイドでご提案します。</p>
+          </div>
+          <div class="flow-step fade">
+            <span class="step-num en">STEP 04</span>
+            <h3>セッション開始</h3>
+            <p>マンツーマンセッションと生活習慣サポートで、理想の姿勢へ。定期的に姿勢を再分析し、変化を見える化します。</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -1284,6 +1299,7 @@ function initToggleSection(toggleId, bodyId) {
 }
 initToggleSection('featuresToggle', 'featuresBody');
 initToggleSection('recommendToggle', 'recommendBody');
+initToggleSection('flowToggle', 'flowBody');
 
 // FAQ accordion
 document.querySelectorAll('.faq-item').forEach(item => {
