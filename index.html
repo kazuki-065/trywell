@@ -234,23 +234,17 @@ section{padding:110px 5%;}
 .feature-text p{font-size:14px;color:var(--text-light);letter-spacing:.04em;}
 
 /* ---------- Flow ---------- */
-.flow{background:var(--green);position:relative;}
-.flow::before{
-  content:"";position:absolute;inset:0;
-  background:radial-gradient(ellipse at 15% 20%, rgba(240,165,0,.14) 0%, transparent 50%);
-}
-.flow .container{position:relative;}
 .flow-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
 .flow-step{
-  background:rgba(255,255,255,.05);
-  border:1px solid rgba(255,255,255,.12);
-  border-radius:4px;padding:38px 26px;position:relative;
+  background:#fff;
+  border-radius:6px;padding:38px 26px;position:relative;
+  box-shadow:0 6px 30px rgba(23,58,99,.07);
   transition:.3s;
 }
-.flow-step:hover{background:rgba(255,255,255,.09);transform:translateY(-4px);}
-.flow-step .step-num{font-family:'Montserrat',sans-serif;font-size:13px;color:var(--gold-light);letter-spacing:.2em;margin-bottom:16px;display:block;}
-.flow-step h3{font-size:17px;color:#fff;font-weight:700;margin-bottom:12px;letter-spacing:.05em;}
-.flow-step p{font-size:13px;color:rgba(255,255,255,.65);line-height:1.9;}
+.flow-step:hover{transform:translateY(-4px);box-shadow:0 10px 30px rgba(23,58,99,.1);}
+.flow-step .step-num{font-family:'Montserrat',sans-serif;font-size:13px;color:var(--gold);letter-spacing:.2em;margin-bottom:16px;display:block;}
+.flow-step h3{font-size:17px;color:var(--ink);font-weight:700;margin-bottom:12px;letter-spacing:.05em;}
+.flow-step p{font-size:13px;color:var(--text-light);line-height:1.9;}
 
 /* ---------- Price ---------- */
 .price{background:var(--ivory);}
@@ -690,13 +684,13 @@ footer{background:#1d2b3a;padding:60px 5% 32px;color:rgba(255,255,255,.7);}
 <!-- ===== Flow ===== -->
 <section class="flow" id="flow">
   <div class="container">
-    <div class="sec-head light fade">
+    <div class="sec-head fade">
       <span class="en">FLOW</span>
       <h2 class="serif">ご利用の流れ</h2>
     </div>
 
     <div class="features-toggle-wrap fade">
-      <button class="features-toggle light" id="flowToggle" type="button">
+      <button class="features-toggle" id="flowToggle" type="button">
         <span>詳しく見る</span><span class="toggle"></span>
       </button>
     </div>
