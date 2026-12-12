@@ -159,32 +159,6 @@ section{padding:110px 5%;}
 .fade{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease;}
 .fade.visible{opacity:1;transform:none;}
 
-/* ---------- Concerns ---------- */
-.concerns{background:var(--ivory);}
-.concern-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;}
-.concern-card{
-  background:#fff;border-radius:4px;padding:0 0 28px;
-  border-top:3px solid var(--gold);
-  box-shadow:0 4px 20px rgba(23,58,99,.06);
-  text-align:center;overflow:hidden;
-}
-.concern-card .icon-img{width:100%;aspect-ratio:4/3;object-fit:cover;margin:0 0 20px;display:block;}
-.concern-card h3,.concern-card p{padding-left:28px;padding-right:28px;}
-.concern-card h3{font-size:16px;color:var(--ink);margin-bottom:10px;font-weight:700;letter-spacing:.05em;}
-.concern-card p{font-size:13px;color:var(--text-light);line-height:1.8;}
-.concern-grid .concern-card:nth-child(4n+1){border-top-color:var(--leaf);}
-.concern-grid .concern-card:nth-child(4n+2){border-top-color:var(--green);}
-.concern-grid .concern-card:nth-child(4n+3){border-top-color:var(--gold);}
-.concern-grid .concern-card:nth-child(4n+4){border-top-color:var(--leaf);}
-.concern-msg{
-  text-align:center;margin-top:56px;
-  font-size:clamp(17px,2.2vw,24px);color:var(--ink);font-weight:600;letter-spacing:.08em;line-height:2;
-}
-.concern-msg strong{color:var(--gold);font-weight:700;}
-@media (max-width:480px){
-  .concern-msg{font-size:16px;}
-}
-
 /* ---------- About / Philosophy ---------- */
 .about-lead{text-align:center;max-width:640px;margin:-32px auto 56px;font-size:15px;color:var(--text-light);letter-spacing:.05em;line-height:2;}
 .about-three{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:64px;}
@@ -523,7 +497,6 @@ footer{background:#1d2b3a;padding:60px 5% 32px;color:rgba(255,255,255,.7);}
   </button>
   <nav id="nav">
     <ul>
-      <li><a href="#concerns">お悩み</a></li>
       <li><a href="#features">選ばれる理由</a></li>
       <li><a href="#flow">ご利用の流れ</a></li>
       <li><a href="#price">料金プラン</a></li>
@@ -585,39 +558,6 @@ footer{background:#1d2b3a;padding:60px 5% 32px;color:rgba(255,255,255,.7);}
       <p>身体が変わることで自信が生まれ、新しいことに挑戦したくなる。そんな「人生が豊かになるきっかけ」を届けたいと考えています。</p>
     </div>
     <p class="about-closing serif fade">あなたの「変わりたい」を、<br class="mobile-break">「変われた」に。<br>その一歩を、TRY WELLが全力で<br class="mobile-break">サポートします。</p>
-  </div>
-</section>
-
-<!-- ===== Concerns ===== -->
-<section class="concerns" id="concerns">
-  <div class="container">
-    <div class="sec-head fade">
-      <span class="en">CONCERNS</span>
-      <h2 class="serif">こんなお悩み、ありませんか?</h2>
-    </div>
-    <div class="concern-grid">
-      <div class="concern-card fade">
-        <img class="icon-img" src="assets/concern-1.jpg" alt="長時間のデスクワークで猫背になり前かがみになっている様子">
-        <h3>デスクワークで猫背に</h3>
-        <p>長時間のPC作業で背中が丸まり、首や肩が常に重い。写真に写る自分の姿勢にがっかりする。</p>
-      </div>
-      <div class="concern-card fade">
-        <img class="icon-img" src="assets/concern-2.jpg" alt="慢性的な肩こり・腰痛で肩を押さえている様子">
-        <h3>慢性的な肩こり・腰痛</h3>
-        <p>マッサージや整体に通ってもすぐ元通り。根本から改善したいけれど、何をすればいいかわからない。</p>
-      </div>
-      <div class="concern-card fade">
-        <img class="icon-img" src="assets/concern-3.jpg" alt="ジムでのトレーニングに疲れて座り込む様子">
-        <h3>ジムが続かない</h3>
-        <p>大手ジムに入会しても、正しいフォームがわからず効果を実感できないまま幽霊会員に。</p>
-      </div>
-      <div class="concern-card fade">
-        <img class="icon-img" src="assets/concern-4.jpg" alt="姿勢が整い晴れやかな表情で空を見上げる様子">
-        <h3>見た目の印象を変えたい</h3>
-        <p>反り腰でお腹がぽっこり、巻き肩で老けて見える。姿勢のせいでスタイルが悪く見えてしまう。</p>
-      </div>
-    </div>
-    <p class="concern-msg fade serif">その不調、原因は「筋力不足」ではなく<br><strong>「姿勢のクセ」</strong>かもしれません。</p>
   </div>
 </section>
 
@@ -1208,7 +1148,6 @@ footer{background:#1d2b3a;padding:60px 5% 32px;color:rgba(255,255,255,.7);}
       <small><span style="color:#8fd06b;">WELLNESS</span>・<span style="color:#8ab4e4;">WELL-BEING</span>・<span style="color:#ffd063;">WELFARE</span></small>
     </div>
     <ul class="footer-nav">
-      <li><a href="#concerns">お悩み</a></li>
       <li><a href="#features">選ばれる理由</a></li>
       <li><a href="#flow">ご利用の流れ</a></li>
       <li><a href="#price">料金プラン</a></li>
